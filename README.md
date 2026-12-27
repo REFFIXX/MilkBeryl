@@ -135,15 +135,17 @@ There is nothing to flash yet, and no date. It comes when it is smooth.
 |---|---|---|---|
 | [MilkFlint4](https://github.com/REFFIXX/MilkFlint4) | Flint 4 (`GL-BE14000`) | Wi-Fi 7 router, where it all starts | **[Ready](https://github.com/REFFIXX/MilkFlint4/releases/latest)** |
 | [MilkFlint2](https://github.com/REFFIXX/MilkFlint2) | Flint 2 (`GL-MT6000`) | Wi-Fi 6 router | **[Ready](https://github.com/REFFIXX/MilkFlint2/releases/latest)** |
-| [MilkBerylAX](https://github.com/REFFIXX/MilkBerylAX) | Beryl AX (`GL-MT3000`) | Travel router with Wi-Fi 6 | Coming Soon™ |
+| [MilkBeryl7](https://github.com/REFFIXX/MilkBerylBeryl7) | Beryl 7 (`GL-MT3600BE`) | Travel router with Wi-Fi 7 | [Beta](https://github.com/REFFIXX/MilkBerylBeryl7/releases) |
+| [MilkBerylAX](https://github.com/REFFIXX/MilkBerylAX) | Beryl AX (`GL-MT3000`) | Travel router with Wi-Fi 6 | [Beta](https://github.com/REFFIXX/MilkBerylAX/releases) |
 | **MilkBeryl** | Beryl (`GL-MT1300`) | Small travel router with a microSD slot | You are here |
-| [MilkBrume2](https://github.com/REFFIXX/MilkBrume2) | Brume 2 (`GL-MT2500 / A`) | Security gateway without Wi-Fi | Coming Soon™ |
-| [MilkUI](https://github.com/REFFIXX/MilkUI) | Any OpenWrt router | The UI as a package | Coming Soon™ |
+| [MilkBrume2](https://github.com/REFFIXX/MilkBrume2) | Brume 2 (`GL-MT2500 / A`) | Security gateway without Wi-Fi | [Beta](https://github.com/REFFIXX/MilkBrume2/releases) |
+| [MilkUI](https://github.com/REFFIXX/MilkUI) | Any OpenWrt router | The UI as a package | [Beta](https://github.com/REFFIXX/MilkUI/releases) |
 
 <h2><img src="https://img.shields.io/badge/%E2%97%8F-a9dc76?style=flat-square" alt=""> Want to help?</h2>
 
 - ⭐ **Star the repo** to hear when the milk is served.
 - 💬 **[Open an issue](https://github.com/REFFIXX/MilkBeryl/issues)** if you have a Beryl and want to test, or to tell us what you would miss the most.
+- 🧈 Have a Flint 2 or Flint 4? You can have the whole thing **today**: [MilkFlint2](https://github.com/REFFIXX/MilkFlint2) · [MilkFlint4](https://github.com/REFFIXX/MilkFlint4)
 
 <br>
 
